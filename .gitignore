@@ -1,0 +1,15 @@
+﻿# Compiled binaries and object files
+*.exe
+*.o
+*.obj
+*.out
+
+# Report/assignment PDFs
+*.pdf
+
+# Editor and OS files
+.vscode/
+.vs/
+*.user
+Thumbs.db
+.DS_Store
